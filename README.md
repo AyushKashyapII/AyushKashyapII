@@ -15,6 +15,7 @@ and scalable backend infrastructure.
 fcuk collega and assignments
 needing some coping mechanism 
 endsems start
+first went not so well
 
 getting back to opensource
  <a hre> -->
