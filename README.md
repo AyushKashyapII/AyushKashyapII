@@ -12,12 +12,7 @@ and scalable backend infrastructure.
 <br><br>
 
 <!-- 
-fcuk collega and assignments
-needing some coping mechanism 
-endsems start
-first went not so well
-good green building 
-getting back to opensource
+
  <a hre> -->
 <br>
 
