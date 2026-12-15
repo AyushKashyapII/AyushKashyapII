@@ -12,7 +12,6 @@ and scalable backend infrastructure.
 <br><br>
 
 <!-- 
-trip begins
 mandala 9 x 9
  <a hre> -->
 <br>
