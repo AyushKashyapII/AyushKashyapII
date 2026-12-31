@@ -42,15 +42,6 @@ and scalable backend infrastructure.
 <br>
 
 <!--
-## 🛠️ Open Source Contributions
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Ray-028CF0?style=for-the-badge&logo=ray&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white" />
-</p>
-
-<br>
 
 
 -->
